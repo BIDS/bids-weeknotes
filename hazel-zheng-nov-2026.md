@@ -52,11 +52,9 @@
 
 ### Reflections
 
-* Reflecting on the AV setting and zoom recording for INGRES, Quantstack, and OSPO event.
-  * Handheld microphone cancelling with lectern.
-  * Another camera/audio control monitor on the side of the room (thanks to JK for discovering!).
-  * Zoom recording with main speaker as main screen cannot be achieved, unless download separately and edit later.
-* Need a better way to coordinate intern task progress and relay tasks that need cooperation.
+* Moving forward, make sure to keep timely updating the event projects and markdown files.
+  * Keep the most relevant info on the mds, but make sure to show signs of "having in control" and "we have done this many times before" to assure the event committee.
+  * Will try to minimize over-engineering and make sure to understand every part of the code.
 
 
 ## w/c 16 November 2026
